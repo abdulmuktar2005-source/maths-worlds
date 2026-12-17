@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+  <title>Turn Town</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="./src/style.css" />
+</head>
+<body>
+  <canvas id="c"></canvas>
+
+  <div id="hud" hidden>
+    <div class="pill" id="level-name"></div>
+    <div class="pill dots" id="dots"></div>
+    <div class="pill stars-pill"><span class="star-ico"></span><b id="score">0</b></div>
+  </div>
+
+  <div id="ask" hidden>
+    <button id="hear" class="hear" aria-label="Hear again"></button>
+    <span id="ask-text"></span>
+  </div>
+
+  <div id="program" hidden>
+    <div id="slots" class="slots"></div>
+    <div class="prog-btns">
+      <button id="undo" class="btn ghost small">Undo</button>
+      <button id="go" class="btn go">Go!</button>
+    </div>
+  </div>
+  <div id="tray"></div>
+  <button id="hint" class="btn ghost small hint" hidden>Hint</button>
+
+  <div id="toast"></div>
+  <div id="loading" class="loading">Loading…</div>
+
+  <section id="title" class="screen title-screen" hidden>
+    <h1 class="logo"><span class="l1">Turn</span> <span class="l2">Town</span></h1>
+    <p class="tagline">Every turn counts.</p>
+    <div class="chips">
+      <div class="chip"><span class="ico tap"></span><span>Tap to answer</span></div>
+      <div class="chip"><span class="ico ear"></span><span>Tap to hear again</span></div>
+    </div>
+    <div id="cards" class="cards"></div>
+  </section>
+  <div id="backdrop"></div>
+
+  <section id="end" class="screen" hidden>
+    <h2 id="end-title">Great turning!</h2>
+    <div id="end-stars" class="big-stars"></div>
+    <p id="end-line" class="end-line"></p>
+    <div class="row">
+      <button id="next" class="btn">Next level</button>
+      <button id="replay" class="btn ghost">Play again</button>
+      <button id="menu" class="btn ghost">Menu</button>
+    </div>
+  </section>
+
+  <button id="mute" class="mute">Sound on</button>
+  <a class="back" href="../">← All games</a>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
